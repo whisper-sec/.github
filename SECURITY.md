@@ -18,6 +18,12 @@ and the impact you saw. We will acknowledge your report, work with you on a fix 
 disclosure timeline, and credit you if you wish. Our full policy, including scope and safe
 harbour for good-faith research, is at <https://www.whisper.security/security/disclosure-policy>.
 
+## What to expect
+
+We acknowledge reports within 3 working days and give you our assessment within 10 working
+days. We aim to fix critical issues within 30 days, high-severity issues within 60 days, and
+medium- and low-severity issues within 90 days, counted from triage.
+
 ## Verifying signed releases
 
 Release binaries of the `whisper` CLI are published as signed, checksummed artifacts.
