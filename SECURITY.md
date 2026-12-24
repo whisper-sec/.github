@@ -21,8 +21,8 @@ harbour for good-faith research, is at <https://www.whisper.security/security/di
 ## What to expect
 
 We acknowledge reports within 3 working days and give you our assessment within 10 working
-days. We aim to fix critical issues within 30 days, high-severity issues within 60 days and
-others within 90 days.
+days. We aim to fix critical issues within 30 days, high-severity issues within 60 days, and
+medium- and low-severity issues within 90 days, counted from triage.
 
 ## Verifying signed releases
 
