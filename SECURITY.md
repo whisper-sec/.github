@@ -6,13 +6,17 @@ project-specific detail; where it does, that file takes precedence for that repo
 
 ## Reporting a vulnerability
 
-Please report security issues responsibly and privately to:
+Please do not open a public issue for a security problem. Report it privately in either
+of these ways:
 
-**security@whisper.security**
+1. Use the "Report a vulnerability" button in the Security tab of the repository. This
+   opens a private advisory that only you and our maintainers can see.
+2. Email **security@whisper.security**.
 
-Include enough detail to reproduce the issue. We will acknowledge your report, work
-with you on a fix and a disclosure timeline, and credit you if you wish. Please do not
-open a public issue for security-sensitive reports.
+Include enough detail to reproduce the issue: the version or commit you tested, the steps,
+and the impact you saw. We will acknowledge your report, work with you on a fix and a
+disclosure timeline, and credit you if you wish. Our full policy, including scope and safe
+harbour for good-faith research, is at <https://www.whisper.security/security/disclosure-policy>.
 
 ## Verifying signed releases
 
